@@ -59,7 +59,7 @@ export function HeroSection() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="flex flex-col sm:flex-row gap-4"
           >
-            <Link href="/courses">
+            <Link href="/courses" data-testid="link-hero-explore">
               <Button
                 size="lg"
                 variant="secondary"
@@ -74,7 +74,7 @@ export function HeroSection() {
                 )}
               </Button>
             </Link>
-            <Link href="/contact">
+            <Link href="/contact" data-testid="link-hero-contact">
               <Button
                 size="lg"
                 variant="outline"

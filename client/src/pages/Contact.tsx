@@ -19,14 +19,28 @@ export default function Contact() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (!formData.name || !formData.email || !formData.subject || !formData.message) {
+      toast({ title: t("Error", "خطأ"), description: t("Please fill all required fields", "يرجى ملء جميع الحقول المطلوبة"), variant: "destructive" });
+      return;
+    }
     setIsSubmitting(true);
-    await new Promise((resolve) => setTimeout(resolve, 1000));
-    setIsSubmitting(false);
-    setSubmitted(true);
-    toast({
-      title: t("Message Sent!", "تم إرسال الرسالة!"),
-      description: t("We will get back to you within 24 hours.", "سنتواصل معك خلال 24 ساعة."),
-    });
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      });
+      if (!response.ok) throw new Error("Failed to submit");
+      setSubmitted(true);
+      toast({
+        title: t("Message Sent!", "تم إرسال الرسالة!"),
+        description: t("We will get back to you within 24 hours.", "سنتواصل معك خلال 24 ساعة."),
+      });
+    } catch (error) {
+      toast({ title: t("Error", "خطأ"), description: t("Failed to send message. Please try again.", "فشل في إرسال الرسالة. حاول مرة أخرى."), variant: "destructive" });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const subjects = [

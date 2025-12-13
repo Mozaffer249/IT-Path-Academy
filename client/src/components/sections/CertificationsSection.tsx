@@ -2,7 +2,8 @@ import { Link } from "wouter";
 import { useLanguage } from "@/lib/language-context";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
-import { SiCisco, SiMicrosoft, SiAmazonwebservices, SiRedhat, SiVmware, SiOracle, SiGooglecloud } from "react-icons/si";
+import { SiCisco, SiAmazon, SiRedhat, SiVmware, SiOracle, SiGooglecloud } from "react-icons/si";
+import { Building2 } from "lucide-react";
 import { ArrowRight, ArrowLeft } from "lucide-react";
 
 export function CertificationsSection() {
@@ -10,8 +11,8 @@ export function CertificationsSection() {
 
   const certifications = [
     { name: "Cisco", Icon: SiCisco },
-    { name: "Microsoft", Icon: SiMicrosoft },
-    { name: "AWS", Icon: SiAmazonwebservices },
+    { name: "Microsoft", Icon: Building2 },
+    { name: "AWS", Icon: SiAmazon },
     { name: "Red Hat", Icon: SiRedhat },
     { name: "VMware", Icon: SiVmware },
     { name: "Oracle", Icon: SiOracle },
