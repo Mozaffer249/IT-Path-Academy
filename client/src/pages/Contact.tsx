@@ -51,7 +51,7 @@ export default function Contact() {
   ];
 
   const contactInfo = [
-    { icon: MapPin, labelEn: "Address", labelAr: "العنوان", valueEn: "King Fahd Road, Riyadh, Saudi Arabia", valueAr: "طريق الملك فهد، الرياض، المملكة العربية السعودية" },
+    // { icon: MapPin, labelEn: "Address", labelAr: "العنوان", valueEn: "King Fahd Road, Riyadh, Saudi Arabia", valueAr: "طريق الملك فهد، الرياض، المملكة العربية السعودية" },
     { icon: Phone, labelEn: "Phone", labelAr: "الهاتف", valueEn: "+966 11 234 5678", valueAr: "+966 11 234 5678", dir: "ltr" },
     { icon: Mail, labelEn: "Email", labelAr: "البريد الإلكتروني", valueEn: "info@techproacademy.com", valueAr: "info@techproacademy.com", dir: "ltr" },
     { icon: Clock, labelEn: "Working Hours", labelAr: "ساعات العمل", valueEn: "Sun - Thu: 8:00 AM - 6:00 PM", valueAr: "الأحد - الخميس: 8:00 ص - 6:00 م" },
@@ -140,9 +140,9 @@ export default function Contact() {
                 ))}
               </div>
             </Card>
-            <Card className="p-0 overflow-hidden h-64 lg:h-80">
+            {/* <Card className="p-0 overflow-hidden h-64 lg:h-80">
               <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3624.6898279374!2d46.6752!3d24.7136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjTCsDQyJzQ5LjAiTiA0NsKwNDAnMzAuNyJF!5e0!3m2!1sen!2ssa!4v1234567890" width="100%" height="100%" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="TechPro Academy Location" />
-            </Card>
+            </Card> */}
           </motion.div>
         </div>
       </div>

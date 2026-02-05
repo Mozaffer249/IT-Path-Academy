@@ -320,9 +320,9 @@ export const testimonials: Testimonial[] = [
 ];
 
 export const statistics = {
-  traineesPerYear: 3000,
+  trainingHours: 100,
   trainingPrograms: 150,
-  certifiedTrainers: 20,
+  launchYear: 2026,
   satisfactionRate: 95
 };
 

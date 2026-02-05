@@ -1,6 +1,6 @@
 import { useLanguage } from "@/lib/language-context";
 import { statistics } from "@/lib/data";
-import { Users, BookOpen, GraduationCap, ThumbsUp } from "lucide-react";
+import { Clock, BookOpen, Calendar, ThumbsUp } from "lucide-react";
 import { motion } from "framer-motion";
 
 export function StatisticsSection() {
@@ -8,11 +8,11 @@ export function StatisticsSection() {
 
   const stats = [
     {
-      icon: Users,
-      value: statistics.traineesPerYear,
+      icon: Clock,
+      value: statistics.trainingHours,
       suffix: "+",
-      labelEn: "Trainees Annually",
-      labelAr: "متدرب سنوياً"
+      labelEn: "Training Hours",
+      labelAr: "ساعة تدريبية"
     },
     {
       icon: BookOpen,
@@ -22,11 +22,11 @@ export function StatisticsSection() {
       labelAr: "برنامج تدريبي"
     },
     {
-      icon: GraduationCap,
-      value: statistics.certifiedTrainers,
-      suffix: "+",
-      labelEn: "Certified Trainers",
-      labelAr: "مدرب معتمد"
+      icon: Calendar,
+      value: statistics.launchYear,
+      suffix: "",
+      labelEn: "Platform Launched",
+      labelAr: "منصة أُطلقت عام"
     },
     {
       icon: ThumbsUp,
@@ -52,8 +52,8 @@ export function StatisticsSection() {
           </h2>
           <p className="text-lg text-primary-foreground/80 max-w-2xl mx-auto">
             {t(
-              "Years of excellence in IT training and professional development",
-              "سنوات من التميز في التدريب على تقنية المعلومات والتطوير المهني"
+              "Excellence in IT training and professional development",
+              "التميز في التدريب على تقنية المعلومات والتطوير المهني"
             )}
           </p>
         </motion.div>

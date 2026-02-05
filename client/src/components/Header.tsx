@@ -23,7 +23,6 @@ export function Header() {
     { href: "/courses", labelEn: "Courses", labelAr: "الدورات" },
     { href: "/services", labelEn: "Services", labelAr: "الخدمات" },
     { href: "/certifications", labelEn: "Certifications", labelAr: "الشهادات" },
-    { href: "/overseas", labelEn: "Overseas Training", labelAr: "التدريب الدولي" },
     { href: "/about", labelEn: "About Us", labelAr: "من نحن" },
     { href: "/contact", labelEn: "Contact", labelAr: "تواصل معنا" },
   ];

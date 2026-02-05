@@ -73,22 +73,22 @@ export function CourseCard({
 
         <div className="grid grid-cols-2 gap-3 mb-4 text-sm">
           <div className="flex items-center gap-2 text-muted-foreground">
-            <Clock className="h-4 w-4 flex-shrink-0" />
+            <Clock className="h-4 w-4 flex-shrink-0 text-primary" />
             <span>{duration}</span>
           </div>
           <div className="flex items-center gap-2 text-muted-foreground">
-            <BarChart3 className="h-4 w-4 flex-shrink-0" />
+            <BarChart3 className="h-4 w-4 flex-shrink-0 text-primary" />
             <span>{t(levelLabels[level]?.en || level, levelLabels[level]?.ar || level)}</span>
           </div>
           {hasLabs && (
             <div className="flex items-center gap-2 text-muted-foreground">
-              <FlaskConical className="h-4 w-4 flex-shrink-0" />
+              <FlaskConical className="h-4 w-4 flex-shrink-0 text-primary" />
               <span>{t("Practical Labs", "مختبرات عملية")}</span>
             </div>
           )}
           {certification && (
             <div className="flex items-center gap-2 text-muted-foreground">
-              <Award className="h-4 w-4 flex-shrink-0" />
+              <Award className="h-4 w-4 flex-shrink-0 text-primary" />
               <span>{t("Certification", "شهادة")}</span>
             </div>
           )}

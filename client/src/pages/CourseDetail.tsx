@@ -158,14 +158,14 @@ export default function CourseDetail() {
 
                 <div className="space-y-3">
                   <div className="flex items-center gap-3">
-                    <Clock className="h-5 w-5 text-muted-foreground" />
+                    <Clock className="h-5 w-5 text-primary" />
                     <div>
                       <div className="font-medium">{t("Duration", "المدة")}</div>
                       <div className="text-sm text-muted-foreground">{course.duration}</div>
                     </div>
                   </div>
                   <div className="flex items-center gap-3">
-                    <BarChart3 className="h-5 w-5 text-muted-foreground" />
+                    <BarChart3 className="h-5 w-5 text-primary" />
                     <div>
                       <div className="font-medium">{t("Level", "المستوى")}</div>
                       <div className="text-sm text-muted-foreground">
@@ -175,7 +175,7 @@ export default function CourseDetail() {
                   </div>
                   {course.certification && (
                     <div className="flex items-center gap-3">
-                      <Award className="h-5 w-5 text-muted-foreground" />
+                      <Award className="h-5 w-5 text-primary" />
                       <div>
                         <div className="font-medium">{t("Certification", "الشهادة")}</div>
                         <div className="text-sm text-muted-foreground">{course.certification}</div>
@@ -184,7 +184,7 @@ export default function CourseDetail() {
                   )}
                   {course.hasLabs && (
                     <div className="flex items-center gap-3">
-                      <FlaskConical className="h-5 w-5 text-muted-foreground" />
+                      <FlaskConical className="h-5 w-5 text-primary" />
                       <div>
                         <div className="font-medium">{t("Labs", "المختبرات")}</div>
                         <div className="text-sm text-muted-foreground">

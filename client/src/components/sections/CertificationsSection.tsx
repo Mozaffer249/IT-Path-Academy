@@ -30,12 +30,12 @@ export function CertificationsSection() {
           className="text-center mb-12"
         >
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            {t("Certifications & Accreditations", "الشهادات والاعتمادات")}
+            {t("Global References for Our Training Paths", "مرجعيات عالمية لمساراتنا التدريبية")}
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             {t(
-              "International accreditations and partnerships that ensure training quality and alignment with job market requirements.",
-              "اعتمادات وشراكات دولية تضمن جودة التدريب ومواكبته لمتطلبات سوق العمل."
+              "Training programs from global curricula and standards, designed to prepare trainees for job market requirements.",
+              "برامج تدريبية من مناهج ومعايير عالمية، صُممت لتأهيل المتدربين لمتطلبات سوق العمل"
             )}
           </p>
         </motion.div>
@@ -52,7 +52,7 @@ export function CertificationsSection() {
               key={cert.name}
               className="flex flex-col items-center justify-center p-4 rounded-lg bg-background border transition-all hover:shadow-md group"
             >
-              <cert.Icon className="h-12 w-12 md:h-14 md:w-14 text-muted-foreground group-hover:text-foreground transition-colors" />
+              <cert.Icon className="h-12 w-12 md:h-14 md:w-14 text-primary group-hover:text-primary/80 transition-colors" />
               <span className="text-xs md:text-sm font-medium mt-3 text-muted-foreground group-hover:text-foreground transition-colors">
                 {cert.name}
               </span>

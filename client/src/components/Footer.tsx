@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { useLanguage } from "@/lib/language-context";
-import { GraduationCap, Mail, Phone, MapPin, Facebook, Twitter, Linkedin, Instagram } from "lucide-react";
+import { GraduationCap, Mail, Facebook, Twitter, Linkedin, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
@@ -11,7 +11,6 @@ export function Footer() {
     { href: "/courses", labelEn: "Courses", labelAr: "الدورات" },
     { href: "/certifications", labelEn: "Certifications", labelAr: "الشهادات" },
     { href: "/services", labelEn: "Services", labelAr: "الخدمات" },
-    { href: "/overseas", labelEn: "Overseas Training", labelAr: "التدريب الدولي" },
   ];
 
   const companyLinks = [
@@ -91,19 +90,6 @@ export function Footer() {
           <div>
             <h3 className="font-semibold mb-4">{t("Contact Info", "معلومات الاتصال")}</h3>
             <ul className="space-y-3">
-              <li className="flex items-start gap-3 text-sm text-muted-foreground">
-                <MapPin className="h-4 w-4 mt-0.5 flex-shrink-0" />
-                <span>
-                  {t(
-                    "King Fahd Road, Riyadh, Saudi Arabia",
-                    "طريق الملك فهد، الرياض، المملكة العربية السعودية"
-                  )}
-                </span>
-              </li>
-              <li className="flex items-center gap-3 text-sm text-muted-foreground">
-                <Phone className="h-4 w-4 flex-shrink-0" />
-                <span dir="ltr">+966 11 234 5678</span>
-              </li>
               <li className="flex items-center gap-3 text-sm text-muted-foreground">
                 <Mail className="h-4 w-4 flex-shrink-0" />
                 <span dir="ltr">info@techproacademy.com</span>
